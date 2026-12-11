@@ -1,0 +1,10 @@
+{
+  // FDC は静的ファイルの配信だけ。Worker は http → https の転送にのみ使う（全パス）
+  "name": "meryds-fdc",
+  "main": "worker/redirect.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page", "binding": "ASSETS", "run_worker_first": true },
+  "routes": [{ "pattern": "fdc.meryds.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
